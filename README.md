@@ -42,7 +42,7 @@ Replace the machine-specific `use_python()` call in the function script with the
 reticulate::use_condaenv("ccc_protocols", required = TRUE)
 ```
 
-## 3. Inputs
+## 2. Inputs
 
 ### Single-cell expression data
 
@@ -70,7 +70,7 @@ The function splits the resource by `mode`, excludes `UNCAT`, and drops modes wi
 
 You can also create your own annotation file, provided it contains an object named `ncomms8866_human` with the required columns listed above.
 
-## 4. Quick start
+## 3. Quick start
 
 Run the workflow from the repository root. Save your SCE object as `data/sce_data.rds`, or change `data_file` below to point to your own `.rds` file. Make sure the ligand–receptor annotation file is available at `data/ncomms8866_human.rda` or use your own annotation `.rda` file.
 
@@ -199,7 +199,7 @@ top_lr <- get_top_elements(lr_factors, n = 5, element_col = "lr")
 # the identifier column name and the element_col argument.
 ```
 
-## 5. Function reference
+## 4. Function reference
 
 | Function | Main inputs or settings | Output |
 |---|---|---|
